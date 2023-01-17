@@ -4,7 +4,7 @@
 * The OpenComputers thread library is implemented using coroutines (Lua is not natively multithreaded). A context switch between these "threads" can only happen during a `computer.pullSignal()` call (or `event.pull()` and `os.sleep()` since they call this function).
   * This means that if a process is making some non-direct calls to components (such as telling a transposer to transfer items), events like user input will be delayed.
   * The pull signal call needs to happen occasionally during the program. There is only a handful of seconds that a program is allowed to run without yielding before the mod's tick handler kills it.
-* The reboot command does not power cycle a computer! To safely unload and reload the Lua environment on a machine, make sure to physically power it off (with the power button) and back on again.
+* **The reboot command does not power cycle a computer!** To safely unload and reload the Lua environment on a machine, make sure to physically power it off (with the power button) and back on again.
 
 ## Notes
 
