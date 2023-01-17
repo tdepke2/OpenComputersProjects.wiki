@@ -10,6 +10,13 @@
 
 * Interesting discovery(?): seems like the text reordering problem in programs with the command thread pattern (specifically oc_energistics) may be caused by io.read() mixed with writing. Could get around this by having enter key enable input (ctrl+d to disable)?
 
+## Future Project Ideas
+
+* Drone logistics, just like logistics robots in Factorio. This would be used for oc_energistics too.
+* Portable ore density scanner, uses a tablet with a geolyzer.
+* Drone follower, it could help carry stuff (or just be a pet, like Robit from Mekanism).
+* Modular hologram displays (connect multiple together for a larger hologram). Could have some fancy 3D graphics renders if performance will allow it.
+
 ## General Tasks
 
 <details>
