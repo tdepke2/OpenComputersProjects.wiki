@@ -1,12 +1,19 @@
-## Notes
+## Lua and OpenComputers Tips
 
 * In Lua, mixed tables (sequential integer keys and string keys) are generally a bad practice. Try to avoid.
+* The OpenComputers thread library is implemented using coroutines (Lua is not natively multithreaded). A context switch between these "threads" can only happen during a `computer.pullSignal()` call (or `event.pull()` and `os.sleep()` since they call this function).
+  * This means that if a process is making some non-direct calls to components (such as telling a transposer to transfer items), events like user input will be delayed.
+  * The pull signal call needs to happen occasionally during the program. There is only a handful of seconds that a program is allowed to run without yielding before the mod's tick handler kills it.
+* The reboot command does not power cycle a computer! To safely unload and reload the Lua environment on a machine, make sure to physically power it off (with the power button) and back on again.
+
+## Notes
+
 * Interesting discovery(?): seems like the text reordering problem in programs with the command thread pattern (specifically oc_energistics) may be caused by io.read() mixed with writing. Could get around this by having enter key enable input (ctrl+d to disable)?
 
-## Pending Tasks
+## General Tasks
 
 <details>
-<summary>Expand/Collapse</summary>
+<summary><b> TODO </b></summary>
 
 * Finish testing of some mostly-finished programs (like minibuilder and tgol) and mark these as done. These don't need a fancy readme page.
 * Lots of FIXMEs and TODOs in the code, I wonder who keeps adding them? Hmm.
@@ -16,11 +23,8 @@
 * Add README for xprint.
 
 </details>
-
-## Finished Tasks
-
 <details>
-<summary>Expand/Collapse</summary>
+<summary><b> DONE </b></summary>
 
 * Just reorganized files, shit got hella broke.
   * I think we good?
