@@ -57,6 +57,9 @@
 * Allow user to modify the contents of the storage inventories directly by re-scanning the contents periodically.
   * This should scan one inventory at a time and wait a short delay to avoid starvation of other threads. Also should be possible to disable completely.
   * Potential problem if a crafting operation is running while user pulls out items that are reserved, we would just cancel the crafting operation in error for this case.
+* How do we skip reserving outputs from crafting? maybe pass list of exceptions to handleDroneInsert().
+  * For now, outputs will buffer and all release when operation completed.
+  * Might be able to determine which outputs are not used as inputs (not listed as a dependency) and allow negative reservations for these?
 
 </details>
 <details>
