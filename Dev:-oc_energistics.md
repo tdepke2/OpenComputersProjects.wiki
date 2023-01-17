@@ -1,7 +1,7 @@
-Development Notes and Story Tracking.
+# Development Notes and Story Tracking.
 
 --------------------------------------------------------------------------------
-# New System Layout
+## New System Layout
 
 * Storage server controls transposer network.
 * Crafting server controls auto-crafting jobs and drone flight plans.
@@ -9,7 +9,7 @@ Development Notes and Story Tracking.
 * Want to keep storage network separate from the auto-crafting stuff, so that it can be used independently.
 
 --------------------------------------------------------------------------------
-# General Tasks
+## General Tasks
 
 <details>
 <summary><b> TODO </b></summary>
@@ -45,7 +45,7 @@ Development Notes and Story Tracking.
 </details>
 
 --------------------------------------------------------------------------------
-# Storage Tasks
+## Storage Tasks
 
 <details>
 <summary><b> TODO </b></summary>
@@ -75,7 +75,7 @@ Development Notes and Story Tracking.
 </details>
 
 --------------------------------------------------------------------------------
-# Crafting Tasks
+## Crafting Tasks
 
 <details>
 <summary><b> TODO </b></summary>
@@ -104,7 +104,7 @@ Development Notes and Story Tracking.
 </details>
 
 --------------------------------------------------------------------------------
-# Interface Tasks
+## Interface Tasks
 
 <details>
 <summary><b> TODO </b></summary>
@@ -135,7 +135,7 @@ Development Notes and Story Tracking.
 </details>
 
 --------------------------------------------------------------------------------
-# Bugs
+## Bugs
 
 * Too many, thanks lua.
 * Got a very strange "process library exception handler crashed: table: <table ID>" when pulling an item out of input inventory (that was unable to insert into storage cuz full).
