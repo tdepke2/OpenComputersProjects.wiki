@@ -28,6 +28,7 @@
 * Split up files in libdstructs so they can be included in programs separately. Clean up tests and bitset too.
 * More work to do in libmatrix.
 * Add README for xprint.
+* The new systemd_utils should be used in ocvnc now. Also should use enum (from libapptools) in more places.
 
 </details>
 <details>
