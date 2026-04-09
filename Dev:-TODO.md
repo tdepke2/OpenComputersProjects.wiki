@@ -29,6 +29,7 @@
 * More work to do in libmatrix.
 * Add README for xprint.
 * The new systemd_utils should be used in ocvnc now. Also should use enum (from libapptools) in more places.
+* Functions in libitem like getItemFullName() and iterators should be used in oc_energistics. Still need to check if skipping empty is valid in the use cases there, and also the item/slot are swapped around.
 
 </details>
 <details>
